@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#main{
+    height: 40px;
+    width: 100%;
+    background-color: black;
+}
+.one li{
+    list-style: none;
+    float:left;
+    text-transform: capitalize;
+    font-size: 20px;
+    line-height: 40px;
+    position: relative;
+}
+.one a{
+    border-radius: 30px;
+    color: aliceblue;
+    padding: 0 30px;
+    text-decoration: none;
+    display: block;
+}
+.one a:hover{
+    background-color: aquamarine;
+    color: black;
+}
+.two{
+    position: absolute;
+    background-color: black;
+    visibility: hidden;
+    
+}
+.two li{
+    width: 220px;
+    position: relative;
+}
+.one li:hover .two{
+    visibility: visible;
+}
+.two a:hover{
+    background-color: blueviolet;
+}
+.three{
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: black;
+    visibility: hidden;
+}
+.three li{
+    width: 250px;
+}
+.two li:hover .three{
+    visibility: visible;
+}
+.three a:hover{
+    background-color: chocolate;
+    
+}
+#main input{
+    height: 30px;
+    width: 10%;
+    margin-top: 3px;
+    margin-left:50%;
+    transition: .2s linear;
+    text-transform:capitalize;
+    font-size: 15px;
+}
+input:hover{
+    background-color: aquamarine;
+    transform: scale(1.2) translate(-20px);
+
+}
+button{
+    width: 50px;
+    height: 30px;
+    transition: .2s linear;
+    font-size: 15px;
+}
+button:hover{
+    background-color:aquamarine;
+    transform: scale(1.2) translate(-3px);
+}
+.d-one{
+    height:60px;
+    width: 100%;
+    background-color: blueviolet;
+    position: relative;
+}
+.d-two{
+    width: 50%;
+    height: 60px;
+    background-color: chocolate;
+    position: absolute;
+}
+.d-three{
+    width: 100%;
+    height: 60px;
+    /* background-color: aqua; */
+    position: absolute;
+    text-align: center;
+    transition: .2s ease-in-out;
+}
+.d-three h1{
+    font-size: 50px;
+}
+.d-three:hover{
+    transform: scale(1.2);
+}
+span{
+    font-size: 60px;
+    color: wheat;
+}
+.d-main{
+    width: 60%;
+    height: 400px;
+    background-color: rgb(107, 196, 48);
+    margin: 0 auto;
+    margin-top: 40px;
+    position: relative;
+}
+.c-one{
+    width: 35%;
+    height: 400px;
+    background-color: blueviolet;
+    position: absolute;
+}
+.c-two{
+    width: 35%;
+    height: 400px;
+    background-color: bisque;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
